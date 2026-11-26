@@ -52,11 +52,11 @@ def main():
     #     print_process=True
     # )
     
-    # Option 5: UberLLM (uncomment to use)
+    # Option 5: MartLLM (uncomment to use)
     # agent = Agent(
-    #     api_key=os.getenv("UBERLLM_API_KEY"),
+    #     api_key=os.getenv("MARTLLM_API_KEY"),
     #     model="deepseek/deepseek-v4.1-flash",
-    #     base_url="https://api.uberllm.dev/v1",
+    #     base_url="https://api.martllm.com/v1",
     #     reader=reader,
     #     print_process=True
     # )

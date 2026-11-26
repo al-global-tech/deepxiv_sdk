@@ -638,10 +638,10 @@ agent = Agent(
     model="openai/gpt-4o-mini"
 )
 
-# UberLLM
+# MartLLM
 agent = Agent(
-    api_key="your_uberllm_key",
-    base_url="https://api.uberllm.dev/v1",
+    api_key="your_martllm_key",
+    base_url="https://api.martllm.com/v1",
     model="deepseek/deepseek-v4.1-flash"
 )
 
